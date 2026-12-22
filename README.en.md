@@ -4,7 +4,7 @@ Paste math from AI chats into Typora. Converts KaTeX MathML (which usually has n
 
 [![release](https://img.shields.io/github/v/release/BianJi777/PasteLaTeX?color=22c55e)](https://github.com/BianJi777/PasteLaTeX/releases)
 [![test](https://github.com/BianJi777/PasteLaTeX/actions/workflows/test.yml/badge.svg)](https://github.com/BianJi777/PasteLaTeX/actions/workflows/test.yml)
-[![license](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![license](https://img.shields.io/badge/license-MITNC--1.0-red.svg)](LICENSE)
 
 ![before and after](docs/comparison-deepseek-chatgpt.png)
 
@@ -110,4 +110,5 @@ npm run build
 
 ## License
 
-MIT
+MIT + NO CLAUDE License (MITNC-1.0) — source-available, not OSI open source.
+Restrictions apply only to Anthropic / Claude; everyone else keeps MIT-style terms. See [LICENSE](LICENSE).

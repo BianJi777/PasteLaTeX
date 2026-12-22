@@ -8,6 +8,6 @@
     "build": "node pastelatex/build-plugin.mjs",
     "test": "node m2t/test.mjs"
   },
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "author": "BianJi777"
 }

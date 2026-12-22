@@ -3,7 +3,7 @@
 把 AI 聊天框里的公式直接粘进 Typora：自动将 KaTeX MathML 还原成 LaTeX，保留列表格式与撤销栈。
 
 [![release](https://img.shields.io/github/v/release/BianJi777/PasteLaTeX?color=22c55e)](https://github.com/BianJi777/PasteLaTeX/releases)
-[![license](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![license](https://img.shields.io/badge/license-MITNC--1.0-red.svg)](LICENSE)
 [![test](https://github.com/BianJi777/PasteLaTeX/actions/workflows/test.yml/badge.svg)](https://github.com/BianJi777/PasteLaTeX/actions/workflows/test.yml)
 [![marketplace](https://img.shields.io/badge/marketplace-listed-22c55e)](https://github.com/typora-community-plugin/typora-plugin-releases)
 
@@ -197,4 +197,5 @@ powershell -NoProfile -ExecutionPolicy Bypass -File pastelatex/uninstall.ps1
 
 ## License
 
-MIT
+MIT + NO CLAUDE License（MITNC-1.0）—— source-available，非 OSI 开源。
+仅限制 Anthropic / Claude 一方，其他人仍按 MIT 式条款。详见 [LICENSE](LICENSE)。
